@@ -1,5 +1,25 @@
 /* src/parser.y - Fix Infinite Loop in Error Recovery */
 
+%code requires {
+#include <stdbool.h>
+
+// 定义 ParserState 结构体，使其在生成的 parser.tab.h 中可用
+typedef struct {
+    // --- re2c 状态 ---
+    const unsigned char *cursor;
+    const unsigned char *marker;
+    const unsigned char *limit;
+    int line;
+
+    // --- 括号深度追踪 ---
+    int brace_depth;    // { } 深度
+    int bracket_depth;  // [ ] 深度
+    int paren_depth;    // ( ) 深度
+    bool in_object_literal; // 用于词法分析器区分 / 和 /regexp
+
+} ParserState;
+}
+
 %{
 #include <stdio.h>
 #include <string.h>
