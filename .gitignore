@@ -1,0 +1,56 @@
+# Ignore test data (toggle if you want to keep small testcases under version control)
+/tests
+
+# Build outputs
+build/
+*.o
+*.so
+*.a
+*.out
+*.exe
+
+# Generated parser / lexer (if generated into project root as well)
+parser.tab.c
+parser.tab.h
+lexer.c
+
+# Logs
+log/
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Swap / backup files
+*~
+*.swp
+*.swo
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Archives / datasets
+*.zip
+*.tar.gz
+*.tar
+
+# npm / node artifacts (if ever added)
+node_modules/
+
+# Misc
+tags
+cTags
+coverage/
+/.cache
