@@ -46,6 +46,35 @@ __pycache__/
 *.tar.gz
 *.tar
 
+# Windows alternate data streams / download markers
+*.Zone.Identifier
+
+# Explicit large dataset archives
+JavaScript_Datasets-main.zip
+
+# Ensure build outputs and tool-generated files are ignored
+build/
+build/**
+build/*
+
+# Ensure logs are ignored
+log/
+logs/
+log/**
+
+# Ignore compiled objects and executables explicitly
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Ignore parser/lexer generated files
+parser.tab.c
+parser.tab.h
+lexer.c
+
+
 # npm / node artifacts (if ever added)
 node_modules/
 
